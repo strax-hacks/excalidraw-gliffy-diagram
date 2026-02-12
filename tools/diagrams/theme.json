@@ -1,0 +1,55 @@
+{
+  "name": "ikea-muted-modern",
+  "canvas": {
+    "viewBackgroundColor": "#FAF7F2"
+  },
+  "colors": {
+    "strokePrimary": "#2B2F33",
+    "strokeSecondary": "#5E6A73",
+    "text": "#1F2327",
+    "fills": {
+      "neutral": "#ECE7DF",
+      "info": "#D7E6EF",
+      "success": "#DCE8DE",
+      "warning": "#F1E1C6",
+      "note": "#E7E0EE",
+      "risk": "#F1DADF"
+    }
+  },
+  "mapping": {
+    "stroke": {
+      "#1e1e1e": "#2B2F33"
+    },
+    "fill": {
+      "#e3f2fd": "#D7E6EF",
+      "#e8f5e9": "#DCE8DE",
+      "#fff3e0": "#F1E1C6",
+      "#ede7f6": "#E7E0EE",
+      "#fce4ec": "#F1DADF"
+    }
+  },
+  "defaults": {
+    "fillStyle": "solid",
+    "strokeStyle": "solid",
+    "strokeWidth": {
+      "shape": 2,
+      "line": 2,
+      "text": 1
+    },
+    "roughness": 0,
+    "fontFamily": {
+      "default": 2,
+      "code": 3
+    },
+    "fontSize": {
+      "body": 20,
+      "small": 16,
+      "title": 28
+    },
+    "rectangleRoundnessType": 3,
+    "arrow": {
+      "endArrowhead": "arrow",
+      "startArrowhead": null
+    }
+  }
+}

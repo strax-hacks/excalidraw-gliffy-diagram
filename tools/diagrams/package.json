@@ -1,0 +1,8 @@
+{
+  "name": "checkout-admin-ui-diagram-tools",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.50.1"
+  }
+}
